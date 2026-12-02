@@ -1,6 +1,6 @@
-# 🔥 GitHub Trending Daily - 2026-12-01
+# 🔥 GitHub Trending Daily - 2026-12-02
 
-**更新时间**: 2026-12-01 15:30 UTC
+**更新时间**: 2026-12-02 21:06 UTC
 
 ---
 
